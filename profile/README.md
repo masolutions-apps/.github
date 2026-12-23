@@ -1,0 +1,12 @@
+# We make simple, useful software
+
+MA Solutions is small and independent. Everything we make comes together at **[masolutions.pages.dev](https://masolutions.pages.dev/)**.
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/masolutions-apps/.github/main/profile/ma-store.png" width="56" alt=""> | **[MA Store](https://masolutions-store.pages.dev/)**<br>Free Android apps for the things you do every day, in one place that keeps them up to date. | [Website](https://masolutions-store.pages.dev/) · [Files](https://github.com/masolutions-apps/ma-store) |
+| <img src="https://raw.githubusercontent.com/masolutions-apps/.github/main/profile/breeze.png" width="56" alt=""> | **[Breeze](https://masolutions-breeze.pages.dev/)**<br>A calm place to write R on your Mac, with results explained in plain words. | [Website](https://masolutions-breeze.pages.dev/) · [Files](https://github.com/masolutions-apps/breeze) |
+
+Found a problem or have an idea? [Tell us what you think](https://masolutions-store.pages.dev/#feedback).
+
+<sub>An independent project, not connected with the companies whose systems our apps run on.</sub>
