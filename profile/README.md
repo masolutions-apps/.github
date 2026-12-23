@@ -6,6 +6,7 @@ MA Solutions is small and independent. Everything we make comes together at **[m
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/masolutions-apps/.github/main/profile/ma-store.png" width="56" alt=""> | **[MA Store](https://masolutions-store.pages.dev/)**<br>Free Android apps for the things you do every day, in one place that keeps them up to date. | [Website](https://masolutions-store.pages.dev/) · [Files](https://github.com/masolutions-apps/ma-store) |
 | <img src="https://raw.githubusercontent.com/masolutions-apps/.github/main/profile/breeze.png" width="56" alt=""> | **[Breeze](https://masolutions-breeze.pages.dev/)**<br>A calm place to write R on your Mac, with results explained in plain words. | [Website](https://masolutions-breeze.pages.dev/) · [Files](https://github.com/masolutions-apps/breeze) |
+| <img src="https://raw.githubusercontent.com/masolutions-apps/.github/main/profile/grafiv.png" width="56" alt=""> | **[GrafIV](https://masolutions-grafiv.pages.dev/)**<br>Reads old books and scans on your Mac and gives you a copy you can search, select and quote. | [Website](https://masolutions-grafiv.pages.dev/) · [Files](https://github.com/masolutions-apps/grafiv) |
 
 Found a problem or have an idea? [Tell us what you think](https://masolutions-store.pages.dev/#feedback).
 
